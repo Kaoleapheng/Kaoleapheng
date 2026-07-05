@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kao Leapheng — Full Stack Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="glow-bg"></div>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo">Portfolio<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section id="home" class="container hero">
+  <div>
+    <p class="eyebrow">Hello, It's Me</p>
+    <h1>Kao Leapheng</h1>
+    <h2>And I'm a <span class="accent" id="typed-role">Frontend Dev</span></h2>
+    <p>I build clean, fast, and accessible interfaces — turning designs into interactive experiences with modern HTML, CSS, and JavaScript.</p>
+    <div class="socials">
+      <a href="#" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.4.36a9.09 9.09 0 0 1-2.88 1.1A4.52 4.52 0 0 0 16.11 0c-2.5 0-4.52 2.02-4.52 4.52 0 .35.04.7.11 1.03A12.94 12.94 0 0 1 1.64.9a4.48 4.48 0 0 0 1.4 6.04A4.4 4.4 0 0 1 1 6.4v.06a4.52 4.52 0 0 0 3.63 4.43 4.5 4.5 0 0 1-2.04.08 4.52 4.52 0 0 0 4.22 3.14A9.06 9.06 0 0 1 1 15.58 12.8 12.8 0 0 0 7.29 17.5c8.35 0 12.92-6.92 12.92-12.92 0-.2 0-.39-.02-.58A9.22 9.22 0 0 0 23 3z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+    <a href="#" class="btn" id="downloadCv">Download CV</a>
+  </div>
+
+  <div class="hex-wrap">
+    <div class="hex-glow"></div>
+    <div class="hex-photo">
+      <img class="profile"src="src/Unknown.jpg" alt="Kao Leapheng">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="container reveal">
+  <span class="section-tag">Get To Know</span>
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="about-grid">
+    <div class="about-photo">
+      
+        <img src="src/cult.jpg" alt="Kao leapheng">
+      
+    </div>
+    <div class="about-text">
+      <p>I'm Kao Leapheng, a frontend developer who enjoys turning ideas into interfaces people actually want to use. I focus on performance, accessibility, and small details that make a product feel considered rather than assembled.</p>
+      <p>Over the past few years I've worked with startups and small teams to ship landing pages, dashboards, and design systems — always with an eye for clean code and clean design working together.</p>
+      <div class="stats-row">
+        <div><div class="stat-num">0+</div><div class="stat-label">Projects Shipped</div></div>
+        <div><div class="stat-num">1</div><div class="stat-label">Years Experience</div></div>
+        <div><div class="stat-num">0</div><div class="stat-label">Happy Clients</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="container reveal">
+  <span class="section-tag">What I Do</span>
+  <h2 class="section-title">My <span>Skills</span></h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+      <div class="skill-name">HTML / CSS</div>
+      <div class="bar-track"><div class="bar-fill" data-pct="95"></div></div>
+      <span class="skill-pct">95%</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></div>
+      <div class="skill-name">JavaScript</div>
+      <div class="bar-track"><div class="bar-fill" data-pct="55"></div></div>
+      <span class="skill-pct">55%</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></div>
+      <div class="skill-name">React</div>
+      <div class="bar-track"><div class="bar-fill" data-pct="65"></div></div>
+      <span class="skill-pct">65%</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+      <div class="skill-name">UI Design</div>
+      <div class="bar-track"><div class="bar-fill" data-pct="80"></div></div>
+      <span class="skill-pct">80%</span>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="container reveal">
+  <span class="section-tag">Recent Work</span>
+  <h2 class="section-title">My <span>Portfolio</span></h2>
+  <div class="work-grid">
+    <div class="work-card">
+      <div class="work-thumb">
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg>
+      </div>
+      <div class="work-body">
+        <span class="work-tag">Web App</span>
+        <h3 class="work-title">Finance Dashboard</h3>
+        <p class="work-desc">A responsive analytics dashboard with live charts and dark-mode UI.</p>
+      </div>
+    </div>
+    <div class="work-card">
+      <div class="work-thumb">
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h9l3 3v17H6z"/><path d="M15 2v3h3"/></svg>
+      </div>
+      <div class="work-body">
+        <span class="work-tag">Landing Page</span>
+        <h3 class="work-title">SaaS Product Site</h3>
+        <p class="work-desc">Conversion-focused marketing site built with a component design system.</p>
+      </div>
+    </div>
+    <div class="work-card">
+      <div class="work-thumb">
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18V6l8 6z"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+      </div>
+      <div class="work-body">
+        <span class="work-tag">E-Commerce</span>
+        <h3 class="work-title">Sneaker Store</h3>
+        <p class="work-desc">Full storefront with cart, filters, and smooth checkout flow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container reveal">
+  <span class="section-tag">Get In Touch</span>
+  <h2 class="section-title">Contact <span>Me</span></h2>
+  <div class="contact-grid">
+    <div class="contact-info-card">
+      <div class="item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h4>Location</h4><p>Phnom Penh, Cambodia</p></div>
+      </div>
+      <div class="item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+        <div><h4>Email</h4><p>hello@kaoleapheng.dev</p></div>
+      </div>
+      <div class="item">
+        <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.99.33 1.97.6 2.92a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 极简主义风格，注重功能性和用户体验。
+    </div>
+    <form class="form-grid" id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Subject" class="full">
+      <textarea placeholder="Your Message" class="full" required></textarea>
+      <div class="full"><button type="submit" class="btn">Send Message</button></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> <span class="accent">KAO LEAPHENG</span>. All rights reserved.</p>
+</footer>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Active nav link highlight
+  const sections = document.querySelectorAll('section');
+  const navItems = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 120;
+      if (window.scrollY >= top) current = sec.getAttribute('id');
+    });
+    navItems.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+
+  // Typing effect for role
+  const roles = ['Frontend Dev', 'UI Designer', 'React Developer', 'Problem Solver'];
+  const roleEl = document.getElementById('typed-role');
+  let ri = 0, ci = 0, deleting = false;
+  function typeLoop(){
+    const word = roles[ri];
+    if(!deleting){
+      ci++;
+      roleEl.textContent = word.slice(0, ci);
+      if(ci === word.length){ deleting = true; setTimeout(typeLoop, 1400); return; }
+    } else {
+      ci--;
+      roleEl.textContent = word.slice(0, ci);
+      if(ci === 0){ deleting = false; ri = (ri+1) % roles.length; }
+    }
+    setTimeout(typeLoop, deleting ? 45 : 85);
+  }
+  typeLoop();
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        if(e.target.id === 'skills'){
+          e.target.querySelectorAll('.bar-fill').forEach(bar => {
+            bar.style.width = bar.dataset.pct + '%';
+          });
+        }
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Contact form (demo only, no backend)
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Thanks! This is a front-end demo — connect a backend or form service to actually receive messages.');
+    this.reset();
+  });
+
+  // Download CV placeholder
+  document.getElementById('downloadCv').addEventListener('click', function(e){
+    e.preventDefault();
+    alert('Add your own CV file and link it here, e.g. <a href="cv.pdf" download>');
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
